@@ -10,7 +10,8 @@
 
 IkaTweaks is currently available in German and English.
 If you want to help me localizing take a look at:
-[https://github.com/YveOne/Userscript-IkaTweaks/tree/master/languages](https://github.com/YveOne/Userscript-IkaTweaks/tree/master/languages)
+[https://github.com/YveOne/Userscript-IkaTweaks/tree/master/languages](https://github.com/YveOne/Userscript-IkaTweaks/tree/master/languages)  
+(Or just take a look at the bottom of the sourcecode)
 
 ### Previews:
 
@@ -24,3 +25,4 @@ If you want to help me localizing take a look at:
 ### Changes:
 ![](https://raw.githubusercontent.com/YveOne/Userscript-IkaTweaks/master/versions/version1.3.png "")
 ![](https://raw.githubusercontent.com/YveOne/Userscript-IkaTweaks/master/versions/version1.4.png "")
+![](https://raw.githubusercontent.com/YveOne/Userscript-IkaTweaks/master/versions/version1.5.png "")
